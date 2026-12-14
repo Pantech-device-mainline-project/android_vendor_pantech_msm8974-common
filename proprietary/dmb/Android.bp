@@ -1,0 +1,18 @@
+// The audio decoders of the stock T-DMB player (VisualOn): BSAC/AAC, MP2
+cc_prebuilt_library_shared {
+    name: "libvoAACDec",
+    srcs: ["libvoAACDec.so"],
+    compile_multilib: "32",
+    stl: "none",
+    check_elf_files: false,
+    strip: { none: true },
+}
+
+cc_prebuilt_library_shared {
+    name: "libvoMP3Dec",
+    srcs: ["libvoMP3Dec.so"],
+    compile_multilib: "32",
+    stl: "none",
+    check_elf_files: false,
+    strip: { none: true },
+}
