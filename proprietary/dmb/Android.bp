@@ -16,3 +16,23 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     strip: { none: true },
 }
+
+// T-DMB HD CAS descrambler (SmartXess from Galaxy S9 G960N)
+cc_prebuilt_library_shared {
+    name: "libSmartXess",
+    srcs: ["libSmartXess.so"],
+    compile_multilib: "32",
+    stl: "none",
+    check_elf_files: false,
+    strip: { none: true },
+    shared_libs: ["libSmartXessPort"],
+}
+
+cc_prebuilt_library_shared {
+    name: "libSmartXessPort",
+    srcs: ["libSmartXessPort.so"],
+    compile_multilib: "32",
+    stl: "none",
+    check_elf_files: false,
+    strip: { none: true },
+}
