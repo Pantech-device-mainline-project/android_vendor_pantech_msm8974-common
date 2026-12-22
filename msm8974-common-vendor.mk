@@ -294,4 +294,5 @@ PRODUCT_PACKAGES += \
     TimeService \
     shutdownlistener \
     PhhIms \
-    PhhImsOverlay
+    PhhImsOverlay \
+    GCam

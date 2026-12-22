@@ -1,0 +1,12 @@
+// Google Camera, ported to the hammerhead camera stack (com.hiru.gcam),
+// in place of Camera2. Signed again with the key of the build.
+android_app_import {
+    name: "GCam",
+    apk: "GCam.apk",
+    default_dev_cert: true,
+    product_specific: true,
+    overrides: ["Camera2"],
+    dex_preopt: {
+        enabled: false,
+    },
+}
