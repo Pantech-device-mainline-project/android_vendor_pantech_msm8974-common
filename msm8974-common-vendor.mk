@@ -16,6 +16,12 @@
 
 PRODUCT_COPY_FILES += \
     vendor/pantech/msm8974-common/proprietary/vendor/bin/mm-qcamera-daemon:system/vendor/bin/mm-qcamera-daemon \
+    vendor/pantech/msm8974-common/proprietary/vendor/firmware/acdb/voice_10_8.bin:system/vendor/firmware/acdb/voice_10_8.bin \
+    vendor/pantech/msm8974-common/proprietary/vendor/firmware/acdb/voice_14_11.bin:system/vendor/firmware/acdb/voice_14_11.bin \
+    vendor/pantech/msm8974-common/proprietary/vendor/firmware/acdb/voice_14_19.bin:system/vendor/firmware/acdb/voice_14_19.bin \
+    vendor/pantech/msm8974-common/proprietary/vendor/firmware/acdb/voice_14_43.bin:system/vendor/firmware/acdb/voice_14_43.bin \
+    vendor/pantech/msm8974-common/proprietary/vendor/firmware/acdb/voice_7_4.bin:system/vendor/firmware/acdb/voice_7_4.bin \
+    vendor/pantech/msm8974-common/proprietary/vendor/firmware/acdb/voice_7_41.bin:system/vendor/firmware/acdb/voice_7_41.bin \
     vendor/pantech/msm8974-common/proprietary/vendor/firmware/cpp_firmware_v1_1_1.fw:system/vendor/firmware/cpp_firmware_v1_1_1.fw \
     vendor/pantech/msm8974-common/proprietary/vendor/firmware/cpp_firmware_v1_1_6.fw:system/vendor/firmware/cpp_firmware_v1_1_6.fw \
     vendor/pantech/msm8974-common/proprietary/vendor/firmware/cpp_firmware_v1_2_0.fw:system/vendor/firmware/cpp_firmware_v1_2_0.fw \
