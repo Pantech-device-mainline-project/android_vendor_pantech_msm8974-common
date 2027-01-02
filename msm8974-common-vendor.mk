@@ -49,6 +49,8 @@ PRODUCT_COPY_FILES += \
     vendor/pantech/msm8974-common/proprietary/vendor/lib/libfpc1080_jni.so:system/vendor/lib/libfpc1080_jni.so \
     vendor/pantech/msm8974-common/proprietary/vendor/bin/netmgrd:system/vendor/bin/netmgrd \
     vendor/pantech/msm8974-common/proprietary/vendor/bin/qmuxd:system/vendor/bin/qmuxd \
+    vendor/pantech/msm8974-common/proprietary/vendor/bin/hw/android.hardware.drm@1.0-service.widevine:system/vendor/bin/hw/android.hardware.drm@1.0-service.widevine \
+    vendor/pantech/msm8974-common/proprietary/vendor/etc/init/android.hardware.drm@1.0-service.widevine.rc:system/vendor/etc/init/android.hardware.drm@1.0-service.widevine.rc \
     vendor/pantech/msm8974-common/proprietary/vendor/etc/data/dsi_config.xml:system/vendor/etc/data/dsi_config.xml \
     vendor/pantech/msm8974-common/proprietary/vendor/etc/data/netmgr_config.xml:system/vendor/etc/data/netmgr_config.xml \
     vendor/pantech/msm8974-common/proprietary/vendor/etc/firmware/a330_pfp.fw:system/vendor/firmware/a330_pfp.fw \
@@ -116,6 +118,7 @@ PRODUCT_COPY_FILES += \
     vendor/pantech/msm8974-common/proprietary/vendor/lib/libsmemlog.so:system/vendor/lib/libsmemlog.so \
     vendor/pantech/msm8974-common/proprietary/vendor/lib/libsystem_health_mon.so:system/vendor/lib/libsystem_health_mon.so \
     vendor/pantech/msm8974-common/proprietary/vendor/lib/libtime_genoff.so:system/vendor/lib/libtime_genoff.so \
+    vendor/pantech/msm8974-common/proprietary/vendor/lib/libwvhidl.so:system/vendor/lib/libwvhidl.so \
     vendor/pantech/msm8974-common/proprietary/vendor/lib/libxml.so:system/vendor/lib/libxml.so \
     vendor/pantech/msm8974-common/proprietary/vendor/lib/libyas530.so:system/vendor/lib/libyas530.so
 
