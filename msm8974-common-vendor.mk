@@ -128,4 +128,4 @@ PRODUCT_PACKAGES += \
     shutdownlistener \
     PhhIms \
     PhhImsOverlay \
-    GCam
+    PantechCamera

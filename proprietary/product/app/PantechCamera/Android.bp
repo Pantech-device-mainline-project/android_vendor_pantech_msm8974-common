@@ -1,0 +1,8 @@
+// The camera app (org.pantech.camera), in place of Camera2
+android_app_import {
+    name: "PantechCamera",
+    apk: "PantechCamera.apk",
+    default_dev_cert: true,
+    product_specific: true,
+    overrides: ["Camera2"],
+}
